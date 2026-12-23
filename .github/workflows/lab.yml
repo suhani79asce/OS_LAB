@@ -1,0 +1,23 @@
+name: Linux lab
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Linux commands
+        working-directory: EX1
+        run: bash basic.sh
+      - name: Permissions and processes
+        working-directory: EX2
+        run: bash permissions.sh
+      - name: System calls
+        working-directory: EX3
+        run: |
+          set -x
+          python3 process_calls.py
+          python3 file_copy3.py
+          cat destination.txt
+          cmp source.txt destination.txt && echo 'Files match'

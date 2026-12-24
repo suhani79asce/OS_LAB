@@ -12,7 +12,7 @@ The [Linux lab workflow](https://github.com/suhani79asce/OS_LAB/actions) runs al
 
 ## Recorded outputs
 
-[Verified Ubuntu run](https://github.com/suhani79asce/OS_LAB/actions/runs/51272564666) · EX1 and EX2 screenshots show the Google Cloud Shell session on 24 December 2026. Text logs and EX3 screenshots come from the Ubuntu run.
+[Verified Ubuntu run](https://github.com/suhani79asce/OS_LAB/actions/runs/51272564666) · All three experiments include Google Cloud Shell screenshots. The text logs come from the separate Ubuntu run, so process IDs and file listings may differ.
 
 - **EX1** · [Text output](EX1/output.txt) · [Screenshot 1](EX1/output-1.png) · [Screenshot 2](EX1/output-2.png) · [Screenshot 3](EX1/output-3.png) · [Screenshot 4](EX1/output-4.png)
 - **EX2** · [Text output](EX2/output.txt) · [Screenshot 1](EX2/output-1.png) · [Screenshot 2](EX2/output-2.png)

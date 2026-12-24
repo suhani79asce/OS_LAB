@@ -12,8 +12,8 @@ The [Linux lab workflow](https://github.com/suhani79asce/OS_LAB/actions) runs al
 
 ## Recorded outputs
 
-[Verified Ubuntu run](https://github.com/suhani79asce/OS_LAB/actions/runs/51272564666) Â· EX1 screenshots show the Google Cloud Shell session on 24 December 2026. Text logs and EX2–3 screenshots come from the Ubuntu run.
+[Verified Ubuntu run](https://github.com/suhani79asce/OS_LAB/actions/runs/51272564666) · EX1 and EX2 screenshots show the Google Cloud Shell session on 24 December 2026. Text logs and EX3 screenshots come from the Ubuntu run.
 
-- **EX1** Â· [Text output](EX1/output.txt) Â· [Screenshot 1](EX1/output-1.png) Â· [Screenshot 2](EX1/output-2.png) Â· [Screenshot 3](EX1/output-3.png) · [Screenshot 4](EX1/output-4.png)
-- **EX2** Â· [Text output](EX2/output.txt) Â· [Screenshot 1](EX2/output-1.png) Â· [Screenshot 2](EX2/output-2.png)
-- **EX3** Â· [Text output](EX3/output.txt) Â· [Screenshot 1](EX3/output-1.png)
+- **EX1** · [Text output](EX1/output.txt) · [Screenshot 1](EX1/output-1.png) · [Screenshot 2](EX1/output-2.png) · [Screenshot 3](EX1/output-3.png) · [Screenshot 4](EX1/output-4.png)
+- **EX2** · [Text output](EX2/output.txt) · [Screenshot 1](EX2/output-1.png) · [Screenshot 2](EX2/output-2.png)
+- **EX3** · [Text output](EX3/output.txt) · [Screenshot 1](EX3/output-1.png)

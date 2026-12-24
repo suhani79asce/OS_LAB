@@ -1,0 +1,73 @@
++ mkdir lab
++ cd lab
++ echo 'Welcome to Operating Systems Lab'
++ ls -l lab.txt
+-rw-r--r-- 1 runner runner 33 Dec 23 07:07 lab.txt
++ chmod 444 lab.txt
++ ls -l lab.txt
+-r--r--r-- 1 runner runner 33 Dec 23 07:07 lab.txt
++ test '!' -w lab.txt
+Read-only file
++ echo 'Read-only file'
++ chmod u+w lab.txt
++ echo 'Hello Everyone'
++ cat lab.txt
+Welcome to Operating Systems Lab
+Hello Everyone
++ chmod 644 lab.txt
++ ls -l lab.txt
++ printf '%s\n' '#!/bin/bash' 'echo Enjoy the Day'
++ chmod 755 greet.sh
+-rw-r--r-- 1 runner runner 48 Dec 23 07:07 lab.txt
++ ./greet.sh
+Enjoy the Day
+++ id -un
+++ id -gn
++ chown runner:runner lab.txt
++ ls -l lab.txt
+-rw-r--r-- 1 runner runner 48 Dec 23 07:07 lab.txt
++ umask
+0022
+u=rwx,g=rx,o=rx
++ umask -S
++ umask 027
++ touch private.txt
++ mkdir restricted
++ ls -ld private.txt restricted
+-rw-r----- 1 runner runner    0 Dec 23 07:07 private.txt
+drwxr-x--- 2 runner runner 4096 Dec 23 07:07 restricted
++ ps -p 2568 -o pid,ppid,comm
+    PID    PPID COMMAND
+   2568    2567 bash
++ ps -e -o pid,comm
++ head
+    PID COMMAND
+      1 systemd
+      2 kthreadd
+      3 pool_workqueue_release
+      4 kworker/R-rcu_gp
+      5 kworker/R-sync_wq
+      6 kworker/R-kvfree_rcu_reclaim
+      7 kworker/R-slub_flushwq
+      8 kworker/R-netns
+      9 kworker/0:0-events
++ ps -ef
++ awk 'NR <= 6 {print $1, $2, $3, $8}'
+UID PID PPID CMD
+root 1 0 /sbin/init
+root 2 0 [kthreadd]
+root 3 2 [pool_workqueue_release]
+root 4 2 [kworker/R-rcu_gp]
+root 5 2 [kworker/R-sync_wq]
++ cd ..
++ bash filemanage.sh
+Folder created
+File1 created
+File2 created
+File3 created
+Files in backup directory:
+file1.txt
+file2.txt
+file3.txt
+./Backup
+File management completed

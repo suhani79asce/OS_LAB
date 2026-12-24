@@ -1,0 +1,20 @@
++ python3 process_calls.py
+Original Process ID: 2597
+Child Process
+Child PID: 2598
+Parent PID: 2597
+Executing ls command using exec()
+file_copy3.py
+process_calls.py
+source.txt
+Parent Process
+Parent PID: 2597
+Child PID: 2598
+Child process completed
++ python3 file_copy3.py
+File data copied successfully
++ cat destination.txt
+Operating Systems Lab - File copy using system calls.
++ cmp source.txt destination.txt
++ echo 'Files match'
+Files match
